@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vialog Support</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@700;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#06122b);--ink:light-dark(#0a1f44,#e8eefc);--mut:light-dark(#4b5a78,#9fb0d4);--blue:light-dark(#1f4fbf,#86adff);--band:light-dark(#eef4ff,#0d2152);--rule:light-dark(#d3dcec,#1b3263);--red:#d7263d}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:var(--blue)}
+header{background:var(--band);border-bottom:4px solid var(--red)}
+.in{max-width:820px;margin:auto;padding:0 max(5vw,18px)}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding-block:22px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.brand svg{width:48px;height:48px;flex:none;border-radius:11px;box-shadow:0 1px 0 var(--rule)}
+.brand b{font:800 26px/1 Sora,system-ui,sans-serif;letter-spacing:-.02em}.brand b span{color:var(--blue)}
+nav{display:flex;flex-wrap:wrap;gap:6px}
+nav a{text-decoration:none;color:var(--ink);font-weight:600;padding:10px 14px;border-radius:10px;min-height:44px;display:inline-flex;align-items:center}
+nav a[aria-current=page]{background:var(--blue);color:#fff}
+main{padding-block:clamp(28px,5vw,56px)}
+h1{font:800 clamp(32px,5vw,44px)/1.08 Sora,system-ui,sans-serif;letter-spacing:-.02em;margin:0 0 8px;text-wrap:balance}
+h1::after{content:"";display:block;width:64px;height:6px;border-radius:3px;background:var(--red);margin-top:16px}
+h2{font:700 22px/1.25 Sora,system-ui,sans-serif;margin:36px 0 8px}
+p,li{max-width:68ch}
+.mut{color:var(--mut)}
+.note{background:var(--band);border-radius:14px;padding:16px 18px;margin:22px 0}
+dl{margin:0}dt{font-weight:600;margin-top:18px}dd{margin:4px 0 0}
+footer{border-top:1px solid var(--rule);padding-block:24px;color:var(--mut);font-size:15px}
+[hidden]{display:none!important}
+@media(max-width:600px){.brand b{font-size:22px}nav{width:100%}nav a{flex:1 1 auto;justify-content:center}}
+</style>
+</head>
+<body>
+<header><div class="in top">
+ <a class="brand" href="#support" aria-label="Vialog support home">
+  <svg viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="t" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#dbe8ff"/></linearGradient><linearGradient id="s" gradientUnits="userSpaceOnUse" x1="24" y1="74" x2="74" y2="22"><stop offset="0" stop-color="#3a6fe3"/><stop offset="1" stop-color="#0a1f44"/></linearGradient></defs><rect width="100" height="100" fill="url(#t)"/><path d="M24 52 L42 74 L74 25" fill="none" stroke="url(#s)" stroke-width="12.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M57.96 59.6 L63 62.89 M60.33 52.97 L63.68 55.15 M65.62 44.48 L70.65 47.77 M68 37.13 L71.35 39.32 M73.29 28.66 L78.32 31.95" stroke="#5b86e5" stroke-width="2.4" stroke-linecap="round"/><path d="M52.06 41.6 L74.85 56.48" stroke="#d7263d" stroke-width="4.2" stroke-linecap="round"/></svg>
+  <b>Via<span>log</span></b>
+ </a>
+ <nav aria-label="Pages"><a href="#support">Support</a><a href="#privacy">Privacy Policy</a><a href="#terms">Terms of Use</a></nav>
+</div></header>
+
+<main class="in">
+<section id="v-support" data-view="support">
+ <h1>Vialog support</h1>
+ <p>Vialog is a reconstitution calculator, dose log and reminder app for iPhone. It works with the numbers you enter and never recommends a dose.</p>
+ <div class="note"><strong>Contact:</strong> email <a id="contact" href="mailto:support@usevialog.com">support@usevialog.com</a>. We usually reply within two business days.</div>
+
+ <h2>Common questions</h2>
+ <dl>
+  <dt>How does the calculator work?</dt>
+  <dd>Enter the amount of peptide in the vial (mg), the bacteriostatic water you added (mL) and the dose you were told to take. Vialog divides the dose by the concentration and shows the volume in mL and the matching mark on a U-100 insulin syringe (100 units = 1 mL). Always check the result against your vial label and your prescriber's instructions.</dd>
+  <dt>I'm not getting reminders.</dt>
+  <dd>Open Settings › Notifications › Vialog and make sure notifications are allowed, then check that a Focus mode isn't silencing them. In Vialog, tap the gear on the Today tab to see the reminder status. iOS lets each app schedule a limited number of reminders ahead of time, so open Vialog at least every couple of weeks to keep them topped up.</dd>
+  <dt>How do I restore Vialog Pro on a new phone?</dt>
+  <dd>Sign in with the same Apple Account, open Vialog, tap the gear on the Today tab and choose <em>Restore purchases</em>.</dd>
+  <dt>How do I cancel my subscription?</dt>
+  <dd>Open the Settings app, tap your name, then <em>Subscriptions</em>, choose Vialog and tap <em>Cancel Subscription</em>. You keep Pro until the end of the period you paid for. You can also get there from the gear on Vialog's Today tab.</dd>
+  <dt>How do I get a refund?</dt>
+  <dd>Purchases are handled by Apple. Request a refund at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</dd>
+  <dt>Where is my data, and how do I delete it?</dt>
+  <dd>Everything you enter stays on your iPhone. Swipe left on a protocol or a history entry to delete it, or delete the app to remove all of its data.</dd>
+ </dl>
+</section>
+
+<section id="v-privacy" data-view="privacy" hidden>
+ <h1>Privacy Policy</h1>
+ <p class="mut">Effective December 2, 2026</p>
+ <p>Vialog is published by Stephen Gabriel Martinez ("we"). This policy explains what happens to information in the Vialog iPhone app.</p>
+
+ <h2>The short version</h2>
+ <p>We don't collect, see or sell any of your data. Vialog has no accounts, no analytics, no advertising and no third-party tracking code.</p>
+
+ <h2>Information you enter</h2>
+ <p>Protocols, doses, dose history, injection sites, notes, vial details and peptides you add are stored only on your device, in the app's private storage. We have no server and never receive this information. If you use iPhone backups (iCloud or a computer), iOS may include the app's data in those backups under Apple's terms. Deleting the app deletes its data from the device.</p>
+
+ <h2>Reminders</h2>
+ <p>Dose reminders are local notifications scheduled on your iPhone. They are not sent through any server.</p>
+
+ <h2>Purchases</h2>
+ <p>Vialog Pro subscriptions are processed by Apple through the App Store. We don't receive your name, email or payment details. The app checks with Apple's StoreKit, on your device, whether your subscription is active. Apple's handling of purchase information is covered by <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</p>
+
+ <h2>Health information</h2>
+ <p>Vialog doesn't read from or write to Apple Health and doesn't share anything you enter with anyone.</p>
+
+ <h2>Children</h2>
+ <p>Vialog is not intended for anyone under 18.</p>
+
+ <h2>Changes</h2>
+ <p>If this policy changes, we'll update this page and the date at the top. If a change ever involved collecting data, we would ask for your consent in the app first.</p>
+
+ <h2>Contact</h2>
+ <p>Questions about privacy: see the contact address on the <a href="#support">Support</a> page.</p>
+</section>
+
+<section id="v-terms" data-view="terms" hidden>
+ <h1>Terms of Use</h1>
+ <p class="mut">Effective December 2, 2026</p>
+ <p>These terms apply to the Vialog iPhone app, published by Stephen Gabriel Martinez. By using Vialog you agree to them and to Apple's <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Licensed Application End User License Agreement</a>, which also governs your use of the app.</p>
+
+ <h2>What Vialog is, and isn't</h2>
+ <p>Vialog is a calculator, logbook and reminder tool. It converts the numbers you enter into syringe units and reminds you at the times you choose. It does not recommend doses, diagnose, treat or prevent any condition, and it is not medical advice. Library entries are general reference descriptions only.</p>
+ <p>You are responsible for the values you enter and for following the instructions of a licensed healthcare professional. Always check every calculation against your vial label and your prescription before you use it. If you're unsure, ask your prescriber or a pharmacist.</p>
+
+ <h2>Reminders</h2>
+ <p>Reminders depend on your iPhone's notification settings, Focus modes and iOS limits. Don't rely on Vialog as your only way to remember a dose.</p>
+
+ <h2>Vialog Pro subscriptions</h2>
+ <p>Vialog Pro is available as an auto-renewing subscription, monthly or yearly. Payment is charged to your Apple Account when you confirm the purchase. The subscription renews automatically at the same price unless you cancel at least 24 hours before the end of the current period. You can manage or cancel it in your App Store account settings. Any free trial ends when you buy a subscription. Refunds are handled by Apple.</p>
+
+ <h2>No warranty</h2>
+ <p>Vialog is provided "as is", without warranties of any kind, to the fullest extent the law allows. We don't promise that it will be error-free or always available.</p>
+
+ <h2>Limitation of liability</h2>
+ <p>To the fullest extent the law allows, we are not liable for any injury, loss or damage arising from your use of Vialog, including from doses taken, missed or measured using it.</p>
+
+ <h2>Changes and governing law</h2>
+ <p>We may update these terms; the date at the top shows the latest version. These terms are governed by the laws of the State of California, USA.</p>
+
+ <h2>Contact</h2>
+ <p>See the contact address on the <a href="#support">Support</a> page.</p>
+</section>
+</main>
+<footer><div class="in">© 2026 Stephen Gabriel Martinez · Vialog is not medical advice.</div></footer>
+<script>
+{
+const views=['support','privacy','terms'];
+function show(){let v=location.hash.slice(1);if(!views.includes(v))v='support';
+ for(const s of document.querySelectorAll('[data-view]'))s.hidden=s.dataset.view!==v;
+ for(const a of document.querySelectorAll('nav a')){if(a.getAttribute('href')==='#'+v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')}
+ window.scrollTo(0,0)}
+window.addEventListener('hashchange',show);show();
+}
+</script>
+</body>
+</html>
